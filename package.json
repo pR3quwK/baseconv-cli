@@ -1,0 +1,16 @@
+{
+  "name": "baseconv-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Integer base converter CLI for radix 2 through 36.",
+  "author": "Paige Mercer",
+  "license": "MIT",
+  "bin": {
+    "baseconv": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
